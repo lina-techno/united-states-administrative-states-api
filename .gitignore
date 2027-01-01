@@ -1,18 +1,27 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
 
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Protection complémentaire
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+secrets/
+private/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+.venv/
+*.log
+Thumbs.db
+.idea/
+.vscode/
+test-results/
+playwright-report/
